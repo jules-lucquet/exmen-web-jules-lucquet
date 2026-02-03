@@ -4,14 +4,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Supervision Réseau</title>
-     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
+       <h1 id="titre-principal">Supervision Réseau</h1>
     <header>
         <nav>
             <a href="serveur">serveur</a>
             <a href="recherche">recherche</a>
             <a href="ajouter">ajouter</a>
+             <a href="#"></a>
         </nav>
     </header>
     <main>
@@ -46,6 +48,19 @@
                 <p>En ligne</p>
             </div>
         </article>
+         <form action="" method="get" class="form-example">
+                <div class="form-example">
+                    <label for="name">nom du serveur&nbsp;: </label>
+                    <input type="text" name="name" id="name" required />
+                </div>
+                <div class="form-example">
+                    <label for="email">adresse IP&nbsp;: </label>
+                    <input type="email" name="email" id="email" required />
+                </div>
+                <div class="form-example">
+                    <input type="submit" value="Ajouter" />
+                </div>
+        </form>
         <a><button>Cliquer ici</button><a>
     </main>
    <footer>
